@@ -17,11 +17,11 @@
 	"environment": "client",
 	"entrypoints": {
 		"client": [
-			"org.wildeprojekt.projektloader.client.ProjektLoaderClient",
-			"org.wildeprojekt.projektloader.client.ResourcePackKey"
+			"org.wildeprojekt.loader.client.ProjektLoaderClient",
+			"org.wildeprojekt.loader.client.ResourcePackKey"
 		],
         "preLaunch": [
-            "org.wildeprojekt.projektloader.ProjektLoaderPreLaunch"
+            "org.wildeprojekt.loader.ProjektLoaderPreLaunch"
         ]
     },
 	"depends": {

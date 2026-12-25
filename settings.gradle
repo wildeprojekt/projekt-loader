@@ -9,4 +9,4 @@ pluginManagement {
 	}
 }
 
-rootProject.name = "projekt loader"
+rootProject.name = "projekt-loader"
