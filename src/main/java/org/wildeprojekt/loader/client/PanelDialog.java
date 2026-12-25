@@ -1,8 +1,8 @@
-package org.wildeprojekt.modpacksettings.client;
+package org.wildeprojekt.loader.client;
 
 import lombok.Setter;
 import lombok.experimental.Accessors;
-import org.wildeprojekt.modpacksettings.i18n.Messages;
+import org.wildeprojekt.loader.i18n.Messages;
 
 import javax.swing.*;
 import java.awt.*;
@@ -53,7 +53,7 @@ public class PanelDialog {
         taskbarFrame.setType(Window.Type.NORMAL);
         taskbarFrame.setDefaultCloseOperation(WindowConstants.DISPOSE_ON_CLOSE);
         taskbarFrame.setIconImage(Toolkit.getDefaultToolkit().getImage(
-                PanelDialog.class.getResource("/assets/modpacksettings/icon.png")));
+                PanelDialog.class.getResource("/assets/projektloader/icon.png")));
         taskbarFrame.setSize(0, 0);
         taskbarFrame.setLocation(-10000, -10000); // move it offscreen
         taskbarFrame.setVisible(true); // must be visible for taskbar entry
@@ -67,7 +67,7 @@ public class PanelDialog {
         panel.setLayout(new BorderLayout(10, 10));
         panel.setBorder(BorderFactory.createEmptyBorder(15, 15, 15, 15));
 
-        URL url = PanelDialog.class.getResource("/assets/modpacksettings/icon.png");
+        URL url = PanelDialog.class.getResource("/assets/projektloader/icon.png");
         ImageIcon icon = null;
 
         if (url != null) {

@@ -1,25 +1,27 @@
 {
 	"schemaVersion": 1,
-	"id": "modpacksettings",
+	"id": "wildeprojekt_loader",
 	"version": "${version}",
-	"name": "ModpackSettings",
-	"description": "A basic mod that checks the allocated RAM for the Wildeprojekt Modpack",
+	"name": "Projekt Loader",
+	"description": "Checks for resource pack updates and RAM allocation in the Wildeprojekt modpack",
 	"authors": [
-		"Speklapje300"
+		"Speklapje300",
+		"Duom",
+		"xone"
 	],
 	"contact": {
 		"homepage": "https://wildeprojekt.org/"
 	},
 	"license": "CC0 1.0 Universal",
-	"icon": "assets/modpacksettings/icon.png",
+	"icon": "assets/logo.png",
 	"environment": "client",
 	"entrypoints": {
 		"client": [
-			"org.wildeprojekt.modpacksettings.client.ModpackSettingsClient",
-			"org.wildeprojekt.modpacksettings.client.ResourcePackKey"
+			"org.wildeprojekt.projektloader.client.ProjektLoaderClient",
+			"org.wildeprojekt.projektloader.client.ResourcePackKey"
 		],
         "preLaunch": [
-            "org.wildeprojekt.modpacksettings.ModpackSettingsPrelaunch"
+            "org.wildeprojekt.projektloader.ProjektLoaderPreLaunch"
         ]
     },
 	"depends": {

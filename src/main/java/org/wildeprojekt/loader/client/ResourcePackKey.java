@@ -1,4 +1,4 @@
-package org.wildeprojekt.modpacksettings.client;
+package org.wildeprojekt.loader.client;
 
 import lombok.extern.slf4j.Slf4j;
 import net.fabricmc.api.ClientModInitializer;

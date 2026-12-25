@@ -1,4 +1,4 @@
-package org.wildeprojekt.modpacksettings.resourcepack;
+package org.wildeprojekt.loader.resourcepack;
 
 import com.google.gson.*;
 import lombok.extern.slf4j.Slf4j;

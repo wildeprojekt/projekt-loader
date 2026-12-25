@@ -1,10 +1,10 @@
-# Modpack Settings
+# Projekt Loader
 
 ![Minecraft 1.20.1](https://img.shields.io/badge/Minecraft-1.20.1-62b47a?style=flat-square)
 ![Fabric](https://img.shields.io/badge/Fabric-loader-dbb66e?style=flat-square)
 [![License: CC 1.0](https://img.shields.io/badge/license-CC0%201.0-green.svg?style=flat-square)](LICENSE)
 
-Wildeprojekt Modpack Settings is a client-side [Fabric](https://fabricmc.net/) mod for Minecraft **1.20.1**. This loads
+Projekt Loader is a client-side [Fabric](https://fabricmc.net/) mod for Minecraft **1.20.1**. This loads
 and run before MC Initialization and performs the following verifications:
 
 1. **Checks the allocated RAM** before the game starts and warns the player if the launcher gave the JVM less than 8Gb
@@ -26,7 +26,7 @@ If run on a server, the mod stays silent - no verification is made.
 The config lives at:
 
 ```
-<gameDir>/config/modpacksettings/config.json
+<gameDir>/config/projektloader/config.json
 ```
 
 It is created from the bundled template on first launch. If it is ever malformed, the mod moves it to `config.json.bak`
@@ -118,11 +118,11 @@ Dev-run state (config, `resourcepacks/`, `options.txt`) is written under `run/`,
 ## Project layout
 
 ```
-src/main/java/org/wildeprojekt/modpacksettings/
-├── ModpackSettings.java             # mod id constant
-├── ModpackSettingsPrelaunch.java    # preLaunch entrypoint: runs both checks
+src/main/java/org/wildeprojekt/projektloader/
+├── projektloader.java             # mod id constant
+├── projektloaderPrelaunch.java    # preLaunch entrypoint: runs both checks
 ├── client/
-│   ├── ModpackSettingsClient.java   # client entrypoint (logging only)
+│   ├── projektloaderClient.java   # client entrypoint (logging only)
 │   ├── PreLaunchCheck.java          # RAM threshold + updater invocation
 │   └── PanelDialog.java             # Swing dialogs (pre-Minecraft UI)
 ├── config/ModConfig.java            # config load / merge / save

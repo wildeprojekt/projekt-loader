@@ -1,7 +1,7 @@
-package org.wildeprojekt.modpacksettings.client;
+package org.wildeprojekt.loader.client;
 
 import lombok.extern.slf4j.Slf4j;
-import org.wildeprojekt.modpacksettings.resourcepack.ResourcePackGrabber;
+import org.wildeprojekt.loader.resourcepack.ResourcePackGrabber;
 
 /**
  * Contains prelaunch validation checks for the Minecraft client environment.

@@ -1,4 +1,4 @@
-package org.wildeprojekt.modpacksettings.i18n;
+package org.wildeprojekt.loader.i18n;
 
 import lombok.extern.slf4j.Slf4j;
 
@@ -14,7 +14,7 @@ import java.util.ResourceBundle;
 public final class Messages {
 
     /** Base name of the bundled messages ResourceBundle. */
-    private static final String BUNDLE = "assets.modpacksettings.lang.messages";
+    private static final String BUNDLE = "assets.wildeprojekt.loader.messages";
 
     /** Lazily initialized ResourceBundle for the user's default locale. */
     private static ResourceBundle bundle;
@@ -39,7 +39,7 @@ public final class Messages {
 
         } catch (MissingResourceException exception) {
 
-            LOGGER.warn("Missing Modpack Settings message key {}.", key, exception);
+            LOGGER.warn("Missing Projekt Loader message key {}.", key, exception);
             return key;
         }
     }

@@ -1,4 +1,4 @@
-package org.wildeprojekt.modpacksettings.resourcepack;
+package org.wildeprojekt.loader.resourcepack;
 
 import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
@@ -7,9 +7,9 @@ import com.google.gson.JsonParser;
 import lombok.experimental.StandardException;
 import lombok.extern.slf4j.Slf4j;
 import net.fabricmc.loader.api.FabricLoader;
-import org.wildeprojekt.modpacksettings.ModpackSettings;
-import org.wildeprojekt.modpacksettings.config.ModConfig;
-import org.wildeprojekt.modpacksettings.i18n.Messages;
+import org.wildeprojekt.loader.ProjektLoader;
+import org.wildeprojekt.loader.config.ModConfig;
+import org.wildeprojekt.loader.i18n.Messages;
 
 import java.io.IOException;
 import java.io.InputStream;
@@ -47,7 +47,7 @@ public final class ResourcePackGrabber {
     private static final Duration REQUEST_TIMEOUT = Duration.ofSeconds(30);
 
     /** User agent sent to GitHub API and asset requests. */
-    private static final String USER_AGENT = "ModpackSettings/" + ModpackSettings.MOD_ID;
+    private static final String USER_AGENT = "projekt-loader/" + ProjektLoader.MOD_ID;
 
     /**
      * Private constructor for this utility class.
